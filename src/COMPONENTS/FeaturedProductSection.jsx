@@ -24,7 +24,7 @@ const FeaturedProductSection = ({ products }) => {
       <div className="flex flex-wrap justify-around gap-2 mx-auto ">
         {featuredProductList.map((el) => {
           return (
-            <div className="h-70 w-[48%]  rounded-xl shadow-sm md:w-[32%] mb-2">
+            <div className="h-70 w-[48%]  rounded-xl shadow-sm md:w-[32%] mb-2 hover:scale-103 transition-all">
               <div className="h-[70%]">
                 <img
                   className="w-full h-full object-contain bg-amber-50 rounded-t-xl"

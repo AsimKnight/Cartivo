@@ -21,20 +21,20 @@ const ElectronicsSection = () => {
           Best Selling Smartphones
         </h2>
       </div>
-      <div className=" px-2 flex gap-2 overflow-x-auto shadow-sm pb-2   ">
+      <div className=" px-2 flex md:flex-wrap md:justify-between gap-2 md:gap-y-4 overflow-x-auto  pb-2   ">
         {smartphonesData
           .map((el) => {
             return (
-              <div className="h-75 w-[40%] shadow-2xl shrink-0 rounded-b-xl ">
-                <div className="h-[60%] w-full  p-1">
+              <div className="h-75 w-[45%] md:w-[19%]  md:shadow-sm shrink-0 rounded-xl md:rounded-t-xl bg-mauve-50 border border-gray-200 hover:scale-97 hover:border-b-5 hover:border-b-blue-300 transition-all ">
+                <div className="h-[60%] w-full  ">
                   <img
-                    className=" w-full h-full object-cover "
+                    className=" w-full h-full object-cover md:object-contain bg-white  rounded-t-xl"
                     src={el.images[0]}
                     alt={el.title + "-img"}
                   />
                 </div>
                 <div className=" pl-2 flex flex-col h-[40%] w-full rounded-b-xl ">
-                  <span className="text-[1rem] font-semibold">
+                  <span className="text-[1rem] font-semibold md:text-[1.2rem]">
                     {el.title.slice(0, 13)}
                   </span>
                   <div className="flex gap-3 items-center mt-0.5 mb-1">
