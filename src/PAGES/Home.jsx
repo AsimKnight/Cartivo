@@ -5,6 +5,7 @@ import HeroImage from "../COMPONENTS/HeroImage";
 import BestDeals from "../COMPONENTS/BestDeals";
 import FeaturedProductSection from "../COMPONENTS/FeaturedProductSection";
 import ElectronicsSection from "../COMPONENTS/ElectronicsSection";
+import MenSection from "../COMPONENTS/MenSection";
 
 const Home = () => {
   const [products, setProducts] = useState([]);
@@ -141,6 +142,7 @@ const Home = () => {
       <BestDeals deals={deals} setDeals={setDeals} />
       <FeaturedProductSection products={products} />
       <ElectronicsSection />
+      <MenSection />
     </div>
   );
 };
